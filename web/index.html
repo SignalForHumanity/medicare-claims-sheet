@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Medicare claims sheet: your Medicare.gov download as a spreadsheet</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Medicare claims sheet</h1>
+<p class="lead">Turn the claims file you download from Medicare.gov into a table with
+totals, and spreadsheets you can sort in Excel or Google Sheets. See what each doctor, hospital or
+supplier <strong>may still bill</strong> you, so you can check their bills.</p>
+
+<p class="private"><strong>Private:</strong> your file is read on this device and is never
+uploaded. Nothing is sent anywhere. The page works offline once it has loaded.</p>
+
+<details>
+<summary>How to get your file from Medicare.gov</summary>
+<ol>
+<li>Log in at <strong>medicare.gov</strong> (or help the person you care for log in).</li>
+<li>Go to the claims page, or search the site for “Download my data”.</li>
+<li>Choose to download your claims as a <strong>text file</strong> (.txt), not PDF.</li>
+<li>Choose that file below.</li>
+</ol>
+<p>This works for Original Medicare (Part A and Part B) claims. If you have a Medicare
+Advantage plan, Medicare's file only has drug claims; ask your plan for the rest.</p>
+</details>
+
+<form id="form" onsubmit="return false">
+<p><label for="file">Medicare.gov text file</label><br>
+<input id="file" type="file" accept=".txt,text/plain"></p>
+<fieldset>
+<legend>Only show claims (optional)</legend>
+<label for="from">From</label> <input id="from" type="date">
+<label for="to">To</label> <input id="to" type="date">
+</fieldset>
+</form>
+
+<p id="status" role="status" aria-live="polite">Loading…</p>
+
+<div id="downloads" hidden>
+<button id="dl-claims" type="button">Download claims spreadsheet (CSV)</button>
+<button id="dl-lines" type="button">Download service lines (CSV)</button>
+<button id="print" type="button">Print</button>
+</div>
+
+<div id="report"></div>
+
+<footer>
+<p>This page only copies Medicare's own numbers into columns. It does not tell you whether a bill
+is right or what other insurance covers. For free, unbiased Medicare help, contact your
+State Health Insurance Assistance Program (SHIP) or call 1-800-MEDICARE.</p>
+<p>Free and open source (MIT or Apache-2.0):
+<a href="https://github.com/SignalForHumanity/medicare-claims-sheet">source code and instructions</a>.
+Not made by or affiliated with Medicare or CMS.</p>
+</footer>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,445 @@
+--------------------------------
+MYMEDICARE.GOV PERSONAL HEALTH INFORMATION
+
+--------------------------------
+**********CONFIDENTIAL***********
+
+Produced by the Blue Button (v2.0)
+
+03/30/2026 9:18 AM
+
+
+
+
+--------------------------------
+Demographic
+
+--------------------------------
+
+Source: MyMedicare.gov
+
+
+
+Name: JANE Q SAMPLE
+
+Date of Birth: 01/01/1940
+
+Address Line 1: 123 EXAMPLE ST
+
+
+--------------------------------
+Plans
+
+--------------------------------
+
+Source: MyMedicare.gov
+
+
+
+Contract ID/Plan ID: H9999/001
+
+Plan Period: 01/01/2026 - current
+
+Plan Name: EXAMPLE SUPPLEMENT
+
+
+
+--------------------------------
+Claim Summary
+
+--------------------------------
+
+Source: MyMedicare.gov
+
+
+
+Claim Number: 26073000111
+
+Provider: SMITH FAMILY CLINIC
+
+Provider Billing Address: 1 MAIN ST SPRINGFIELD, IL 62701
+
+Service Start Date: 03/14/2026
+
+Service End Date: 03/14/2026
+
+Amount Charged: $250.00
+
+Medicare Approved: $120.50
+
+Provider Paid: $96.40
+
+You May be Billed: $24.10
+
+Claim Type: PartB
+
+Diagnosis Code 1: I10
+Diagnosis Code 2: E119
+
+--------------------------------
+Claim Lines for Claim Number: 26073000111
+
+--------------------------------
+
+
+
+Line number:  1
+
+Date of Service From:  03/14/2026
+
+Date of Service To:  03/14/2026
+
+Procedure Code/Description:  99214 - Office Or Other Outpatient Visit, Established Patient
+
+Modifier 1/Description:
+
+Modifier 2/Description:
+
+Modifier 3/Description:
+
+Modifier 4/Description:
+
+Quantity Billed/Units:  1
+
+Submitted Amount/Charges:  $180.00
+
+Allowed Amount:  $95.50
+
+Non-Covered:  $84.50
+
+Place of Service/Description:  11 - Office
+
+Type of Service/Description:  1 - Medical Care
+
+Rendering Provider No:  PARTBPROV
+
+Rendering Provider NPI:  1234567893
+
+
+
+Line number:  2
+
+Date of Service From:  03/14/2026
+
+Date of Service To:  03/14/2026
+
+Procedure Code/Description:  36415 - Collection Of Venous Blood By Venipuncture
+
+Modifier 1/Description:
+
+Modifier 2/Description:
+
+Modifier 3/Description:
+
+Modifier 4/Description:
+
+Quantity Billed/Units:  1
+
+Submitted Amount/Charges:  $70.00
+
+Allowed Amount:  $25.00
+
+Non-Covered:  $45.00
+
+Place of Service/Description:  11 - Office
+
+Type of Service/Description:  5 - Diagnostic Laboratory
+
+Rendering Provider No:  PARTBPROV
+
+Rendering Provider NPI:  1234567893
+
+
+
+--------------------------------
+
+
+
+--------------------------------
+
+
+
+Claim Number: 26032000222
+
+Provider: ACME MEDICAL SUPPLY
+
+Provider Billing Address: 9 DEPOT RD, COLUMBUS, OH 43004
+
+Service Start Date: 02/01/2026
+
+Service End Date: 02/01/2026
+
+Amount Charged: $135.00
+
+Medicare Approved: $92.53
+
+Provider Paid: $74.02
+
+You May be Billed: $18.51
+
+Claim Type: DME
+
+Diagnosis Code 1: G4733
+
+--------------------------------
+Claim Lines for Claim Number: 26032000222
+
+--------------------------------
+
+
+
+Line number:  1
+
+Date of Service From:  02/01/2026
+
+Date of Service To:  02/01/2026
+
+Procedure Code/Description:  E0601 - Continuous Positive Airway Pressure (Cpap) Device
+
+Modifier 1/Description:  MS - Six Month Maintenance And Servicing Fee
+
+Modifier 2/Description:  KX - Requirements Specified In The Medical Policy Have Been Met
+
+Modifier 3/Description:
+
+Modifier 4/Description:
+
+Quantity Billed/Units:  1
+
+Submitted Amount/Charges:  $135.00
+
+Allowed Amount:  $92.53
+
+Non-Covered:  $42.47
+
+Place of Service/Description:  12 - Home
+
+Type of Service/Description:  R - Rental of DME
+
+Rendering Provider No:  DMEPROVIDR
+
+Rendering Provider NPI:  1234567893
+
+
+
+--------------------------------
+
+
+
+--------------------------------
+
+
+
+Claim Number: 26005000333
+
+Provider: No Information Available
+
+Provider Billing Address: 
+
+Service Start Date: 01/05/2026
+
+Service End Date: 01/05/2026
+
+Amount Charged: * Not Available *
+
+Medicare Approved: * Not Available *
+
+Provider Paid: * Not Available *
+
+You May be Billed: * Not Available *
+
+Claim Type: PartB
+
+Diagnosis Code 1: M9903
+
+--------------------------------
+Claim Lines for Claim Number: 26005000333
+
+--------------------------------
+
+
+
+Line number:  1
+
+Date of Service From:  01/05/2026
+
+Date of Service To:  01/05/2026
+
+Procedure Code/Description:  98941 - Chiropractic Manipulative Treatment, 3 To 4 Spinal Regions
+
+Modifier 1/Description:  GA - Waiver Of Liability Statement Issued
+
+Modifier 2/Description:
+
+Modifier 3/Description:
+
+Modifier 4/Description:
+
+Quantity Billed/Units:  1
+
+Submitted Amount/Charges:  * Not Available *
+
+Allowed Amount:  * Not Available *
+
+Non-Covered:  * Not Available *
+
+Place of Service/Description:  11 - Office
+
+Type of Service/Description:  1 - Medical Care
+
+Rendering Provider No:  PARTBPROV
+
+Rendering Provider NPI:  1234567893
+
+
+
+--------------------------------
+
+
+
+--------------------------------
+
+
+
+Claim Number: 25324000444
+
+Provider: COUNTY GENERAL HOSPITAL
+
+Provider Billing Address: 500 HOSPITAL DR, SPRINGFIELD, IL 62702
+
+Service Start Date: 11/20/2025
+
+Service End Date: 11/21/2025
+
+Amount Charged: $1,022.50
+
+Medicare Approved: $782.33
+
+Provider Paid: $625.86
+
+You May be Billed: $156.47
+
+Claim Type: Outpatient
+
+Diagnosis Code 1: S52501A
+
+--------------------------------
+Claim Lines for Claim Number: 25324000444
+
+--------------------------------
+
+
+
+Line number:  1
+
+Date of Service From:  11/20/2025
+
+Date of Service To:  11/21/2025
+
+Procedure Code/Description:  73110 - X-Ray Of Wrist, Minimum Of 3 Views
+
+Modifier 1/Description:  26 - Professional Component
+
+Modifier 2/Description:
+
+Modifier 3/Description:
+
+Modifier 4/Description:
+
+Quantity Billed/Units:  1
+
+Submitted Amount/Charges:  $1,022.50
+
+Allowed Amount:  $782.33
+
+Non-Covered:  $240.17
+
+Place of Service/Description:  22 - Outpatient Hospital
+
+Type of Service/Description:  4 - Diagnostic x-ray
+
+Rendering Provider No:  PARTAPROV
+
+Rendering Provider NPI:  1234567893
+
+
+
+--------------------------------
+
+
+
+--------------------------------
+
+
+
+Claim Number: 25336000555
+
+Provider: SMITH FAMILY CLINIC
+
+Provider Billing Address: 1 MAIN ST SPRINGFIELD, IL 62701
+
+Service Start Date: 12/02/2025
+
+Service End Date: 12/02/2025
+
+Amount Charged: $90.00
+
+Medicare Approved: $60.00
+
+Provider Paid: $48.00
+
+You May be Billed: $12.00
+
+Claim Type: PartB
+
+Diagnosis Code 1: I10
+
+--------------------------------
+Claim Lines for Claim Number: 25336000555
+
+--------------------------------
+
+
+
+Line number:  1
+
+Date of Service From:  12/02/2025
+
+Date of Service To:  12/02/2025
+
+Procedure Code/Description:  99213 - Office Or Other Outpatient Visit, Established Patient
+
+Modifier 1/Description:
+
+Modifier 2/Description:
+
+Modifier 3/Description:
+
+Modifier 4/Description:
+
+Quantity Billed/Units:  1
+
+Submitted Amount/Charges:  $90.00
+
+Allowed Amount:  $60.00
+
+Non-Covered:  $30.00
+
+Place of Service/Description:  11 - Office
+
+Type of Service/Description:  1 - Medical Care
+
+Rendering Provider No:  PARTBPROV
+
+Rendering Provider NPI:  1234567893
+
+
+
+--------------------------------
+
+
+
+--------------------------------
+
+
+
